@@ -148,3 +148,7 @@ swift scripts/make-icon.swift     # rebuilds Support/AppIcon.icns from Support/d
 - **Shared addresses:** a site that shares a CDN address with a blocked one can trigger a browser reset too.
 - **Reboot plus clock change:** changing the clock *and* rebooting can shorten a block by the size of the clock change, because the monotonic clock resets at boot.
 - **Not covered:** iPhone and iPad.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
