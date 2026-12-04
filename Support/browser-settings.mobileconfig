@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Turns off each browser's own DNS-over-HTTPS and built-in DNS client, so every browser
+  resolves names through macOS and therefore honours /etc/hosts.
+-->
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadType</key><string>com.google.Chrome</string>
+			<key>PayloadIdentifier</key><string>com.daimonhunter.browserpolicy.chrome</string>
+			<key>PayloadUUID</key><string>4ECDA64A-0870-4D13-B9D4-CF202A75D9D9</string>
+			<key>PayloadVersion</key><integer>1</integer>
+			<key>PayloadDisplayName</key><string>Google Chrome</string>
+			<key>DnsOverHttpsMode</key><string>off</string>
+			<key>BuiltInDnsClientEnabled</key><false/>
+		</dict>
+		<dict>
+			<key>PayloadType</key><string>company.thebrowser.Browser</string>
+			<key>PayloadIdentifier</key><string>com.daimonhunter.browserpolicy.arc</string>
+			<key>PayloadUUID</key><string>794395BB-3522-4FE3-9232-52C945DD7F8F</string>
+			<key>PayloadVersion</key><integer>1</integer>
+			<key>PayloadDisplayName</key><string>Arc</string>
+			<key>DnsOverHttpsMode</key><string>off</string>
+			<key>BuiltInDnsClientEnabled</key><false/>
+		</dict>
+		<dict>
+			<key>PayloadType</key><string>company.thebrowser.dia</string>
+			<key>PayloadIdentifier</key><string>com.daimonhunter.browserpolicy.dia</string>
+			<key>PayloadUUID</key><string>61E1F7A8-78F5-4C55-BF7E-67ED7EAE3E5D</string>
+			<key>PayloadVersion</key><integer>1</integer>
+			<key>PayloadDisplayName</key><string>Dia</string>
+			<key>DnsOverHttpsMode</key><string>off</string>
+			<key>BuiltInDnsClientEnabled</key><false/>
+		</dict>
+		<dict>
+			<key>PayloadType</key><string>net.imput.helium</string>
+			<key>PayloadIdentifier</key><string>com.daimonhunter.browserpolicy.helium</string>
+			<key>PayloadUUID</key><string>444AE430-FF00-4664-931F-6FA36BDBD84D</string>
+			<key>PayloadVersion</key><integer>1</integer>
+			<key>PayloadDisplayName</key><string>Helium</string>
+			<key>DnsOverHttpsMode</key><string>off</string>
+			<key>BuiltInDnsClientEnabled</key><false/>
+		</dict>
+		<dict>
+			<key>PayloadType</key><string>com.brave.Browser</string>
+			<key>PayloadIdentifier</key><string>com.daimonhunter.browserpolicy.brave</string>
+			<key>PayloadUUID</key><string>F84008D6-1AFF-488A-B323-22A145A7A9D9</string>
+			<key>PayloadVersion</key><integer>1</integer>
+			<key>PayloadDisplayName</key><string>Brave</string>
+			<key>DnsOverHttpsMode</key><string>off</string>
+			<key>BuiltInDnsClientEnabled</key><false/>
+		</dict>
+		<dict>
+			<key>PayloadType</key><string>com.microsoft.Edge</string>
+			<key>PayloadIdentifier</key><string>com.daimonhunter.browserpolicy.edge</string>
+			<key>PayloadUUID</key><string>EE5ACD68-EB59-4A35-B428-9D5A13EC606E</string>
+			<key>PayloadVersion</key><integer>1</integer>
+			<key>PayloadDisplayName</key><string>Microsoft Edge</string>
+			<key>DnsOverHttpsMode</key><string>off</string>
+			<key>BuiltInDnsClientEnabled</key><false/>
+		</dict>
+		<dict>
+			<key>PayloadType</key><string>org.mozilla.firefox</string>
+			<key>PayloadIdentifier</key><string>com.daimonhunter.browserpolicy.firefox</string>
+			<key>PayloadUUID</key><string>D3FC570B-0553-4EA0-A290-2F3BC91AEED4</string>
+			<key>PayloadVersion</key><integer>1</integer>
+			<key>PayloadDisplayName</key><string>Firefox</string>
+			<key>EnterprisePoliciesEnabled</key><true/>
+			<key>DNSOverHTTPS</key>
+			<dict>
+				<key>Enabled</key><false/>
+				<key>Locked</key><true/>
+			</dict>
+		</dict>
+	</array>
+	<key>PayloadDisplayName</key><string>Daimon Hunter browser settings</string>
+	<key>PayloadDescription</key><string>Turns off browsers' own secure DNS so Daimon Hunter's website blocking applies in every browser.</string>
+	<key>PayloadIdentifier</key><string>com.daimonhunter.browserpolicy</string>
+	<key>PayloadType</key><string>Configuration</string>
+	<key>PayloadUUID</key><string>D0121E57-E0B1-4CF6-AE27-55C90024978F</string>
+	<key>PayloadVersion</key><integer>1</integer>
+	<key>PayloadScope</key><string>System</string>
+	<key>PayloadRemovalDisallowed</key><false/>
+</dict>
+</plist>

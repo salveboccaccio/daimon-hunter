@@ -1,0 +1,89 @@
+# --- Build output (SwiftPM / Xcode) ---
+.build/
+.swiftpm/
+/build/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.xcuserstate
+*.o
+*.dSYM/
+*.dSYM.zip
+
+# Built app bundles and archives
+*.app/
+*.dmg
+*.pkg
+*.zip
+*.tar.gz
+*.ipa
+
+# --- Local runtime / test data (never commit a real config, key or state) ---
+# The installed service keeps these under /Library; this catches stray copies.
+/config.json
+/state.json
+/key.json
+/hosts.backup
+/fake_usb.json
+/wall_offset
+*.sock
+*.log
+# Settings-page snapshots (DAIMONHUNTER_SNAPSHOT_DIR) show real sites, apps and schedules.
+snapshots/
+shots/
+
+# --- Signing material and secrets ---
+*.p12
+*.pfx
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+*.pem
+*.key
+*.p8
+*.crt
+*.der
+id_rsa*
+id_ed25519*
+.netrc
+.envrc
+*.keychain
+*.keychain-db
+.env
+.env.*
+!.env.example
+*.secret
+secrets/
+
+# --- Editors and tools ---
+.vscode/
+.idea/
+.fleet/
+.cursor/
+.zed/
+.nova/
+.history/
+*.sublime-*
+*.swp
+*.swo
+*~
+*.orig
+*.bak
+*.tmp
+*.xcresult
+*.profraw
+.claude/
+CLAUDE.local.md
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+Thumbs.db
